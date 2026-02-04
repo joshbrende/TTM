@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://ttm-group.co.za/sitemap.xml
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Allow important pages
+Allow: /index.html
+Allow: /services.html
+Allow: /about-me.html
+Allow: /contact.html
+Allow: /portfolio-classic.html
+Allow: /single-project-*.html
+Allow: /service-*.html
+
+# Crawl delay (optional)
+Crawl-delay: 1

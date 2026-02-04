@@ -1,0 +1,11 @@
+# Large archives (GitHub limit 100 MB)
+*.zip
+single-course-25.zip
+
+# LMS env (contains secrets)
+ttm-lms/lms/.env
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.log

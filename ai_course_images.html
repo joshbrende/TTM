@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Course Images Generator</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #0a0a0a;
+            color: white;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .course-image {
+            width: 400px;
+            height: 300px;
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+            margin: 0 auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .course-image svg {
+            width: 100%;
+            height: 100%;
+        }
+        .course-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 15px 0 10px 0;
+            color: #00d4ff;
+            text-align: center;
+        }
+        .course-description {
+            font-size: 14px;
+            color: #ccc;
+            line-height: 1.4;
+            text-align: center;
+        }
+        h1 {
+            text-align: center;
+            color: #00d4ff;
+            margin-bottom: 30px;
+        }
+        .category-header {
+            font-size: 24px;
+            color: #00ff88;
+            margin: 40px 0 20px 0;
+            border-bottom: 2px solid #00ff88;
+            padding-bottom: 10px;
+        }
+        .download-section {
+            margin-top: 40px;
+            text-align: center;
+        }
+        .download-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px;
+            transition: transform 0.3s ease;
+        }
+        .download-btn:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AI Training Program Images</h1>
+        
+        <div class="category-header">Business & Management</div>
+        <div class="image-grid">
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="financeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#006699;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="financePattern" patternUnits="userSpaceOnUse" width="50" height="50">
+                                <circle cx="25" cy="25" r="2" fill="#0099cc" opacity="0.3"/>
+                                <text x="25" y="30" text-anchor="middle" fill="#00d4ff" font-size="12">$</text>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#financeGrad)"/>
+                        <rect width="400" height="300" fill="url(#financePattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">💰</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Finance</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Finance</div>
+                <div class="course-description">Digital currency patterns, financial charts, AI neural networks</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="hrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#ff8e8e;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="hrPattern" patternUnits="userSpaceOnUse" width="60" height="60">
+                                <circle cx="30" cy="30" r="15" fill="none" stroke="#ffb1b1" stroke-width="2"/>
+                                <circle cx="30" cy="30" r="5" fill="#ffd4d4"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#hrGrad)"/>
+                        <rect width="400" height="300" fill="url(#hrPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">👥</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for HR</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for HR</div>
+                <div class="course-description">Connected network nodes, organizational charts</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="marketingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4ecdc4;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#44a08d;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="marketingPattern" patternUnits="userSpaceOnUse" width="80" height="80">
+                                <rect x="0" y="0" width="80" height="20" fill="#096a09" opacity="0.3"/>
+                                <rect x="0" y="30" width="60" height="20" fill="#0f5132" opacity="0.3"/>
+                                <rect x="0" y="60" width="40" height="20" fill="#4ecdc4" opacity="0.3"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#marketingGrad)"/>
+                        <rect width="400" height="300" fill="url(#marketingPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">📈</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Marketing</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Marketing</div>
+                <div class="course-description">Social media patterns, analytics dashboards</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="managementGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="managementPattern" patternUnits="userSpaceOnUse" width="50" height="50">
+                                <line x1="0" y1="25" x2="50" y2="25" stroke="#f093fb" stroke-width="1"/>
+                                <line x1="25" y1="0" x2="25" y2="50" stroke="#f5576c" stroke-width="1"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#managementGrad)"/>
+                        <rect width="400" height="300" fill="url(#managementPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">⚙️</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI Management Framework</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI Management Framework</div>
+                <div class="course-description">Framework grid, management flowcharts</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="salesGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ffecd2;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#fcb69f;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="salesPattern" patternUnits="userSpaceOnUse" width="100" height="100">
+                                <path d="M0,50 Q25,25 50,50 Q75,75 100,50" stroke="#ff9a9e" stroke-width="3" fill="none"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#salesGrad)"/>
+                        <rect width="400" height="300" fill="url(#salesPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">💼</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Sales</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Sales</div>
+                <div class="course-description">Sales funnel patterns, CRM interfaces</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="customerServiceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#a8edea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#fed6e3;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="customerServicePattern" patternUnits="userSpaceOnUse" width="80" height="60">
+                                <rect x="10" y="10" width="60" height="40" rx="5" fill="#ffecd2" opacity="0.3"/>
+                                <text x="40" y="35" text-anchor="middle" fill="#fcb69f" font-size="10">Ticket</text>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#customerServiceGrad)"/>
+                        <rect width="400" height="300" fill="url(#customerServicePattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🎧</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Customer Service</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Customer Service</div>
+                <div class="course-description">Support ticket patterns, chat interfaces</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="operationsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ff9a9e;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#fecfef;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="operationsPattern" patternUnits="userSpaceOnUse" width="60" height="60">
+                                <path d="M0,30 L60,30 M30,0 L30,60" stroke="#fecfef" stroke-width="2"/>
+                                <circle cx="30" cy="30" r="3" fill="#ff9a9e"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#operationsGrad)"/>
+                        <rect width="400" height="300" fill="url(#operationsPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🏭</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Operations</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Operations</div>
+                <div class="course-description">Operational flowcharts, efficiency patterns</div>
+            </div>
+        </div>
+
+        <div class="category-header">Industry-Specific</div>
+        <div class="image-grid">
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="legalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="legalPattern" patternUnits="userSpaceOnUse" width="80" height="60">
+                                <rect x="10" y="10" width="60" height="40" fill="#f093fb" opacity="0.3"/>
+                                <text x="40" y="35" text-anchor="middle" fill="#f5576c" font-size="8">DOC</text>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#legalGrad)"/>
+                        <rect width="400" height="300" fill="url(#legalPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">⚖️</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Legal</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Legal</div>
+                <div class="course-description">Legal document patterns, courtroom elements</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="realEstateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ffecd2;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#fcb69f;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="realEstatePattern" patternUnits="userSpaceOnUse" width="100" height="80">
+                                <polygon points="25,60 50,40 75,60" fill="#ff9a9e" opacity="0.3"/>
+                                <rect x="30" y="60" width="40" height="20" fill="#fecfef" opacity="0.3"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#realEstateGrad)"/>
+                        <rect width="400" height="300" fill="url(#realEstatePattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🏠</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Real Estate</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Real Estate</div>
+                <div class="course-description">Property layouts, market analysis charts</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="insuranceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#a8edea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#fed6e3;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="insurancePattern" patternUnits="userSpaceOnUse" width="60" height="60">
+                                <circle cx="30" cy="30" r="20" fill="none" stroke="#ffecd2" stroke-width="3"/>
+                                <circle cx="30" cy="30" r="8" fill="#fcb69f"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#insuranceGrad)"/>
+                        <rect width="400" height="300" fill="url(#insurancePattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🛡️</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Insurance</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Insurance</div>
+                <div class="course-description">Risk assessment patterns, protection symbols</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="retailGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ff9a9e;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#fecfef;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="retailPattern" patternUnits="userSpaceOnUse" width="80" height="60">
+                                <rect x="10" y="10" width="60" height="40" fill="#fecfef" opacity="0.3"/>
+                                <text x="40" y="35" text-anchor="middle" fill="#ff9a9e" font-size="12">🛒</text>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#retailGrad)"/>
+                        <rect width="400" height="300" fill="url(#retailPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🛒</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Retail</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Retail</div>
+                <div class="course-description">Shopping patterns, inventory systems</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="manufacturingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="manufacturingPattern" patternUnits="userSpaceOnUse" width="60" height="40">
+                                <rect x="0" y="15" width="60" height="10" fill="#f093fb" opacity="0.3"/>
+                                <circle cx="30" cy="20" r="3" fill="#f5576c"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#manufacturingGrad)"/>
+                        <rect width="400" height="300" fill="url(#manufacturingPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🏭</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Manufacturing</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Manufacturing</div>
+                <div class="course-description">Production line patterns, quality control</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="cybersecurityGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#ff8e8e;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="cybersecurityPattern" patternUnits="userSpaceOnUse" width="40" height="40">
+                                <rect x="0" y="0" width="20" height="20" fill="#ffb1b1" opacity="0.3"/>
+                                <rect x="20" y="20" width="20" height="20" fill="#ffd4d4" opacity="0.3"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#cybersecurityGrad)"/>
+                        <rect width="400" height="300" fill="url(#cybersecurityPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🔒</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Cybersecurity</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Cybersecurity</div>
+                <div class="course-description">Security patterns, digital locks, threat detection</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="healthcareGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4ecdc4;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#44a08d;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="healthcarePattern" patternUnits="userSpaceOnUse" width="100" height="50">
+                                <path d="M0,25 Q25,10 50,25 Q75,40 100,25" stroke="#096a09" stroke-width="2" fill="none"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#healthcareGrad)"/>
+                        <rect width="400" height="300" fill="url(#healthcarePattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🏥</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Healthcare</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Healthcare</div>
+                <div class="course-description">Medical data patterns, health monitoring</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="educationGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#a8edea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#fed6e3;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="educationPattern" patternUnits="userSpaceOnUse" width="80" height="60">
+                                <rect x="10" y="10" width="60" height="40" fill="#ffecd2" opacity="0.3"/>
+                                <text x="40" y="35" text-anchor="middle" fill="#fcb69f" font-size="12">📚</text>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#educationGrad)"/>
+                        <rect width="400" height="300" fill="url(#educationPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">📚</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Education</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Education</div>
+                <div class="course-description">Learning patterns, educational interfaces</div>
+            </div>
+        </div>
+
+        <div class="category-header">Technical & Infrastructure</div>
+        <div class="image-grid">
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="aiAgentsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="aiAgentsPattern" patternUnits="userSpaceOnUse" width="80" height="80">
+                                <circle cx="40" cy="40" r="3" fill="#f093fb"/>
+                                <line x1="0" y1="40" x2="80" y2="40" stroke="#f5576c" stroke-width="1"/>
+                                <line x1="40" y1="0" x2="40" y2="80" stroke="#f5576c" stroke-width="1"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#aiAgentsGrad)"/>
+                        <rect width="400" height="300" fill="url(#aiAgentsPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🤖</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">Building AI Agents</text>
+                    </svg>
+                </div>
+                <div class="course-title">Building AI Agents</div>
+                <div class="course-description">Neural network patterns, AI agent interfaces</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logisticsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ffecd2;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#fcb69f;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="logisticsPattern" patternUnits="userSpaceOnUse" width="60" height="40">
+                                <ellipse cx="30" cy="20" rx="25" ry="15" fill="#ff9a9e" opacity="0.3"/>
+                                <ellipse cx="30" cy="20" rx="15" ry="10" fill="#fecfef" opacity="0.3"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#logisticsGrad)"/>
+                        <rect width="400" height="300" fill="url(#logisticsPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🚚</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Logistics</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Logistics</div>
+                <div class="course-description">Supply chain patterns, route optimization</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="energyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4ecdc4;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#44a08d;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="energyPattern" patternUnits="userSpaceOnUse" width="60" height="60">
+                                <line x1="0" y1="30" x2="60" y2="30" stroke="#096a09" stroke-width="2"/>
+                                <line x1="30" y1="0" x2="30" y2="60" stroke="#0f5132" stroke-width="2"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#energyGrad)"/>
+                        <rect width="400" height="300" fill="url(#energyPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">⚡</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Energy</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Energy</div>
+                <div class="course-description">Energy grid patterns, renewable energy symbols</div>
+            </div>
+            
+            <div>
+                <div class="course-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="supplyChainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#a8edea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#fed6e3;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="supplyChainPattern" patternUnits="userSpaceOnUse" width="80" height="60">
+                                <circle cx="40" cy="30" r="15" fill="#ffecd2" opacity="0.3"/>
+                                <circle cx="40" cy="30" r="8" fill="#fcb69f" opacity="0.3"/>
+                            </pattern>
+                        </defs>
+                        <rect width="400" height="300" fill="url(#supplyChainGrad)"/>
+                        <rect width="400" height="300" fill="url(#supplyChainPattern)"/>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-size="48" font-weight="bold">🔗</text>
+                        <text x="200" y="180" text-anchor="middle" fill="white" font-size="16">AI for Supply Chain</text>
+                    </svg>
+                </div>
+                <div class="course-title">AI for Supply Chain</div>
+                <div class="course-description">Connected network patterns, supply flow</div>
+            </div>
+        </div>
+
+        <div class="download-section">
+            <h2>Image Implementation Guide</h2>
+            <p>These SVG images can be directly embedded into your HTML pages or converted to JPG/PNG format.</p>
+            <button class="download-btn" onclick="downloadAllImages()">Download All Images</button>
+            <button class="download-btn" onclick="generateImageCode()">Generate HTML Code</button>
+        </div>
+    </div>
+
+    <script>
+        function downloadAllImages() {
+            // This would typically save all images as files
+            alert('Image download functionality would be implemented here');
+        }
+        
+        function generateImageCode() {
+            // Generate HTML code for embedding images
+            const images = document.querySelectorAll('.course-image svg');
+            let code = '';
+            
+            images.forEach((svg, index) => {
+                const courseTitle = svg.querySelector('text:last-of-type').textContent;
+                code += `<!-- ${courseTitle} -->\n`;
+                code += svg.outerHTML + '\n\n';
+            });
+            
+            console.log('Generated HTML code:', code);
+            alert('HTML code generated! Check console for the code.');
+        }
+    </script>
+</body>
+</html>

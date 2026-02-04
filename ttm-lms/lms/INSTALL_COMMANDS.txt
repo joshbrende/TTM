@@ -1,0 +1,59 @@
+Laravel LMS Installation Commands for PowerShell
+================================================
+
+Copy and paste these commands one by one into PowerShell:
+
+1. Navigate to project:
+cd C:\wamp64\www\TTM\laravel-lms\lms
+
+2. Unset proxy variables:
+$env:HTTP_PROXY = $null
+$env:HTTPS_PROXY = $null
+$env:http_proxy = $null
+$env:https_proxy = $null
+
+3. Update Composer packages:
+composer update laravel/breeze spatie/laravel-permission --no-interaction
+
+4. Regenerate autoloader:
+composer dump-autoload
+
+5. Install Breeze:
+php artisan breeze:install blade --no-interaction
+
+6. Publish Spatie migrations:
+php artisan vendor:publish --provider="Spatie\Permission\PermissionServiceProvider"
+
+7. Run migrations:
+php artisan migrate
+
+8. Seed roles:
+php artisan db:seed --class=RoleSeeder
+
+9. Install NPM packages:
+npm install
+
+10. Build assets:
+npm run build
+
+11. Uncomment auth routes in routes/web.php:
+   - Open routes/web.php
+   - Find: // require __DIR__.'/auth.php';
+   - Change to: require __DIR__.'/auth.php';
+
+12. Create admin user:
+php artisan tinker
+
+Then paste:
+$user = \App\Models\User::create([
+    'name' => 'Admin',
+    'email' => 'admin@ttm-group.co.za',
+    'password' => bcrypt('password123'),
+]);
+$user->assignRole('admin');
+exit
+
+13. Start server:
+php artisan serve
+
+Visit: http://localhost:8000

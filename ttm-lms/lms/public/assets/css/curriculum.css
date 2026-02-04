@@ -1,0 +1,240 @@
+/* Course Curriculum Styling for TTM Design */
+
+/* Curriculum Day Container */
+.tt-curriculum-day {
+    background: var(--tt-bg-color, #0a0a0a);
+    border: 1px solid var(--tt-border-color, rgba(133, 133, 133, 0.5));
+    border-radius: 12px;
+    padding: 40px;
+    margin-bottom: 40px;
+    transition: all 0.3s ease;
+}
+
+.tt-curriculum-day:hover {
+    border-color: var(--tt-main-color, #bf4a1a);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Day Header */
+.tt-curriculum-day-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--tt-main-color, #bf4a1a);
+}
+
+.tt-curriculum-day-number {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--tt-main-color, #bf4a1a);
+    color: #fff;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: 700;
+    font-family: var(--tt-alter-font, "Big Shoulders Display", sans-serif);
+    flex-shrink: 0;
+}
+
+.tt-curriculum-day-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--tt-text-color, #efedea) !important;
+    margin: 0;
+    line-height: 1.3;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* Curriculum Modules */
+.tt-curriculum-modules {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tt-curriculum-module-item {
+    background: var(--tt-dark-color, #121212);
+    border: 1px solid var(--tt-border-color, rgba(133, 133, 133, 0.3));
+    border-radius: 8px;
+    padding: 25px;
+    transition: all 0.3s ease;
+    min-height: auto !important;
+    height: auto !important;
+    overflow: visible !important;
+    display: block;
+}
+
+.tt-curriculum-module-item:hover {
+    transform: translateX(10px);
+    border-color: var(--tt-main-color, #bf4a1a);
+    box-shadow: 0 3px 15px rgba(191, 74, 26, 0.2);
+}
+
+.tt-curriculum-module-header {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.tt-curriculum-module-number {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--tt-main-color, #bf4a1a);
+    color: #fff !important;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    flex-shrink: 0;
+    font-family: var(--tt-alter-font, "Big Shoulders Display", sans-serif);
+    text-align: center;
+    line-height: 1;
+}
+
+.tt-curriculum-module-content {
+    flex: 1;
+    min-width: 0; /* Allows flex item to shrink below content size */
+    overflow: visible !important;
+    width: 100%;
+}
+
+.tt-curriculum-module-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--tt-text-color, #efedea) !important;
+    margin: 0 0 10px 0;
+    line-height: 1.4;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.tt-curriculum-module-time {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--tt-main-color, #bf4a1a);
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.tt-curriculum-module-time i {
+    font-size: 12px;
+}
+
+.tt-curriculum-module-description {
+    font-size: 14px;
+    color: var(--tt-text-muted-color, #8f8f8f);
+    line-height: 1.6;
+    margin: 0;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+    white-space: normal !important;
+    max-height: none !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+}
+
+/* Sidebar */
+.tt-curriculum-sidebar {
+    position: sticky;
+    top: 100px;
+}
+
+.tt-curriculum-sidebar-box {
+    background: var(--tt-bg-color, #0a0a0a);
+    border: 1px solid var(--tt-border-color, rgba(133, 133, 133, 0.5));
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.tt-curriculum-sidebar-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--tt-text-color, #efedea) !important;
+    margin: 0 0 20px 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--tt-border-color, rgba(133, 133, 133, 0.3));
+}
+
+/* Curriculum Stats */
+.tt-curriculum-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tt-curriculum-stat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--tt-border-color, rgba(133, 133, 133, 0.2));
+}
+
+.tt-curriculum-stat-item:last-child {
+    border-bottom: none;
+}
+
+.tt-curriculum-stat-label {
+    font-size: 14px;
+    color: var(--tt-text-muted-color, #8f8f8f);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tt-curriculum-stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--tt-main-color, #bf4a1a);
+    font-family: var(--tt-alter-font, "Big Shoulders Display", sans-serif);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .tt-curriculum-sidebar {
+        position: static;
+        margin-top: 40px;
+    }
+    
+    .tt-curriculum-day {
+        padding: 30px 20px;
+    }
+    
+    .tt-curriculum-day-number {
+        width: 60px;
+        height: 60px;
+        font-size: 24px;
+    }
+    
+    .tt-curriculum-day-title {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tt-curriculum-day-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .tt-curriculum-module-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .tt-curriculum-module-number {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+}
